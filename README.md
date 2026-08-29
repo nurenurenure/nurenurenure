@@ -1,4 +1,4 @@
-# Anna Muravyova
+# Anna Muraveva
 
 Backend developer (Go) focused on building scalable services and system design.
 
